@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# MISE description="Dummy install"
+echo "No install needed"

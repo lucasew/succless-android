@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# MISE description="Dummy codegen"
+echo "No codegen needed"
