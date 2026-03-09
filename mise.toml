@@ -1,0 +1,16 @@
+[tools]
+hugo = "0.134.3" # Pinned to exact version as per rules
+node = "20.17.0"
+prettier = "3.0.3"
+
+[tasks."lint"]
+description = "Check formatting using prettier"
+run = "prettier --check '**/*.md' '**/*.yaml'"
+
+[tasks."fmt"]
+description = "Format using prettier"
+run = "prettier --write '**/*.md' '**/*.yaml'"
+
+[tasks."test"]
+description = "Run hugo test build"
+run = "hugo"

@@ -4,15 +4,15 @@ icon: /app/termux/icon.png
 draft: false
 package_id: com.termux
 download:
-    apkmirror: https://www.apkmirror.com/apk/fredrik-fornwall/termux-fdroid-version/
-    fdroid: https://f-droid.org/packages/com.termux/
-    playstore: https://play.google.com/store/apps/details?id=com.termux
-    sourcecode: https://github.com/termux/termux-app
-    website: https://termux.com/
-    xda: https://www.xda-developers.com/termux-the-ultimate-linux-terminal-emulator-for-android-xda-spotlight/
+  apkmirror: https://www.apkmirror.com/apk/fredrik-fornwall/termux-fdroid-version/
+  fdroid: https://f-droid.org/packages/com.termux/
+  playstore: https://play.google.com/store/apps/details?id=com.termux
+  sourcecode: https://github.com/termux/termux-app
+  website: https://termux.com/
+  xda: https://www.xda-developers.com/termux-the-ultimate-linux-terminal-emulator-for-android-xda-spotlight/
 tags:
-- has-plugin-system
-- terminal
+  - has-plugin-system
+  - terminal
 ---
 
 The most complete terminal emulator for android out there
@@ -34,7 +34,6 @@ It allows you to setup a linux environment without root to use common linux soft
 - You can use Vim/Neovim, customize them and use an external keyboard for productivity
 
 # Screenshots
-
 
 ![](https://raw.githubusercontent.com/termux/termux.github.io/master/files/extra_keys_view.png)
 ![](https://raw.githubusercontent.com/termux/termux.github.io/master/files/hello_framed.png)

@@ -4,13 +4,13 @@ icon: /app/airscreen/icon.png
 draft: false
 package_id: # required: the package id like com.whatsapp for whatsapp
 download:
-    apkmirror: https://www.apkmirror.com/apk/ionitech/airscreen-airplay-miracast/
-    playstore: https://play.google.com/store/apps/details?id=com.ionitech.airscreen
-    website: http://www.airscreenapp.com/
+  apkmirror: https://www.apkmirror.com/apk/ionitech/airscreen-airplay-miracast/
+  playstore: https://play.google.com/store/apps/details?id=com.ionitech.airscreen
+  website: http://www.airscreenapp.com/
 tags:
-- dlna
-- miracast
-- cast
+  - dlna
+  - miracast
+  - cast
 ---
 
 Remote display receiver, useful to use the cast functionality to pass content to an Android device like a tablet.

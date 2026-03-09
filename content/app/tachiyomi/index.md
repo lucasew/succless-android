@@ -4,16 +4,16 @@ icon: https://tachiyomi.org/icons/logo.svg
 draft: false
 package_id: eu.kanade.tachiyomi
 download:
-    fdroid: https://f-droid.org/packages/eu.kanade.tachiyomi
-    sourcecode: https://github.com/tachiyomiorg/tachiyomi
-    website: https://tachiyomi.org/
-    xda: https://forum.xda-developers.com/t/apk-reader-tachiyomi-manga-reader.3941979/
+  fdroid: https://f-droid.org/packages/eu.kanade.tachiyomi
+  sourcecode: https://github.com/tachiyomiorg/tachiyomi
+  website: https://tachiyomi.org/
+  xda: https://forum.xda-developers.com/t/apk-reader-tachiyomi-manga-reader.3941979/
 tags:
-- manga
-- reader
-- downloader
-- has-plugin-system
-- has-dark-theme
+  - manga
+  - reader
+  - downloader
+  - has-plugin-system
+  - has-dark-theme
 ---
 
 Free and open source manga reader for Android
@@ -34,4 +34,3 @@ Free and open source manga reader for Android
 ![tracking light](https://tachiyomi.org/assets/home_tracking-light.png)
 ![reader dark](https://tachiyomi.org/assets/home_reader-dark.png)
 ![reader light](https://tachiyomi.org/assets/home_reader-light.png)
-

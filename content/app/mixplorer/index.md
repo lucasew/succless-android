@@ -5,16 +5,16 @@ icon: /app/mixplorer/icon.png
 draft: false
 package_id: com.mixplorer
 download:
-    apkmirror: https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/
-    playstore: https://play.google.com/store/apps/details?id=com.mixplorer.silver
-    website: https://mixplorer.com/
-    xda: https://forum.xda-developers.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/#post-23109280
+  apkmirror: https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/
+  playstore: https://play.google.com/store/apps/details?id=com.mixplorer.silver
+  website: https://mixplorer.com/
+  xda: https://forum.xda-developers.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/#post-23109280
 tags:
-- file-manager
-- has-dark-theme
-- has-plugin-system
-- reader
-- text-editor
+  - file-manager
+  - has-dark-theme
+  - has-plugin-system
+  - reader
+  - text-editor
 ---
 
 MiXplorer is a fast, smooth, beautiful, reliable and full-featured Android file manager with a simple and intuitive user interface. This app has no ads, is and will always remain free.
@@ -52,4 +52,3 @@ MiXplorer is a fast, smooth, beautiful, reliable and full-featured Android file 
 ![](https://mixplorer.com/images/screenshots/17.png)
 ![](https://mixplorer.com/images/screenshots/18.png)
 ![](https://mixplorer.com/images/screenshots/19.png)
-

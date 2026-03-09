@@ -1,0 +1,1 @@
+- 2024-03-09: Always ensure markdown files pass prettier checks.

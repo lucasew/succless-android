@@ -4,13 +4,13 @@ icon: /app/quickpic/icon.png
 draft: false
 package_id: com.alensw.PicFolder
 download:
-    apkmirror: https://www.apkmirror.com/apk/cheetah-mobile/cm-quickpic/
-    playstore: https://play.google.com/store/apps/details?id=com.alensw.PicFolder
-    xda: https://forum.xda-developers.com/t/app-quickpic-v4-5-2-classic-version.3204543/
+  apkmirror: https://www.apkmirror.com/apk/cheetah-mobile/cm-quickpic/
+  playstore: https://play.google.com/store/apps/details?id=com.alensw.PicFolder
+  xda: https://forum.xda-developers.com/t/app-quickpic-v4-5-2-classic-version.3204543/
 tags:
-- gallery
-- has-image-editor
-- has-network-file-transfer
+  - gallery
+  - has-image-editor
+  - has-network-file-transfer
 ---
 
 **BEWARE**: the newer versions are owned by Cheetah Mobile, that is known to provide crap apps, the older versions work just fine and you can download them using the variant system provided by APKMirror

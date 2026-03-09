@@ -27,4 +27,3 @@ Description of the app
 # Screenshots
 
 Just put images using the markdown notation, might do a carousel like system later
-
