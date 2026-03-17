@@ -1,0 +1,1 @@
+- 2026-03-17: [High] Missing Subresource Integrity (SRI) on third-party scripts
