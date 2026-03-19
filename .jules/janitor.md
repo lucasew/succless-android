@@ -1,0 +1,1 @@
+- 2026-03-19: Remove empty with blocks in Hugo templates
