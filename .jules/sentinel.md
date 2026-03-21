@@ -1,1 +1,1 @@
-- 2026-03-21: [Missing rel noopener noreferrer on external links: check for anchor tags pointing to external domains without the rel attribute]
+- 2026-03-21: [Missing Referrer Policy: check for lack of global referrer policy meta tag which can lead to Referer header leakage across the site]
