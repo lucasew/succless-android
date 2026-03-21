@@ -1,1 +1,1 @@
-- 2026-03-21: [External Links: add rel="noopener noreferrer" to external outbound links to prevent Referer leakage and Reverse Tabnabbing]
+- 2026-03-21: [Missing rel noopener noreferrer on external links: check for anchor tags pointing to external domains without the rel attribute]
