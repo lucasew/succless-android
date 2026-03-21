@@ -1,0 +1,1 @@
+- 2026-03-21: [External Links: add rel="noopener noreferrer" to external outbound links to prevent Referer leakage and Reverse Tabnabbing]
