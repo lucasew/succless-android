@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}">
+<html lang="{{ .Site.Language }}" dir="{{ .Language.LanguageDirection | default `auto` }}">
 <head>
     <script src="https://code.iconify.design/2/2.0.4/iconify.min.js"></script>
     <meta charset="UTF-8">
@@ -18,7 +18,7 @@
     <title>{{block "title" .}}Succless Android{{end}}</title>
 </head>
 
-<body data-page_id="{{ .Permalink | replaceRE "[^a-zA-Z0-9]" "-" }}" data-file_name="{{ with .File }}{{ .Path }}{{ end }}">
+<body data-page_id="{{ .Permalink | replaceRE `[^a-zA-Z0-9]` `-` }}" data-file_name="{{ with .File }}{{ .Path }}{{ end }}">
     <heading id="heading">
         <h1>
             <a href="/">
@@ -31,5 +31,6 @@
         {{ block "payload" . }}
         {{ end }}
     </article>
+</body>
 </html>
 

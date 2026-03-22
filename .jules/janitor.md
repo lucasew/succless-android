@@ -1,0 +1,1 @@
+- 2026-03-22: Always ensure HTML tags are properly closed, especially <body>.
